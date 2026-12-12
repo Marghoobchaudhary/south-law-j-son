@@ -11,21 +11,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Mexico",
         "Firm File#": "262870",
-        "scraped_at": "2026-12-12T00:23:00.772738Z"
-    },
-    {
-        "County": "Barton",
-        "Property Address": "1212 E 16th St",
-        "Property City": "Lamar",
-        "Property Zip": "64759",
-        "Sale Date": "1/6/2027",
-        "Sale Time": "10:30AM",
-        "Continued Date/Time": "N/A",
-        "Opening Bid": "N/A",
-        "Sale Location(City)": "",
-        "Civil Case No.": "Lamar",
-        "Firm File#": "257160",
-        "scraped_at": "2026-12-12T00:23:00.772775Z"
+        "scraped_at": "2026-12-12T22:57:20.209088Z"
     },
     {
         "County": "Barton",
@@ -39,7 +25,21 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Lamar",
         "Firm File#": "263664",
-        "scraped_at": "2026-12-12T00:23:00.772788Z"
+        "scraped_at": "2026-12-12T22:57:20.209114Z"
+    },
+    {
+        "County": "Barton",
+        "Property Address": "1212 E 16th St",
+        "Property City": "Lamar",
+        "Property Zip": "64759",
+        "Sale Date": "1/6/2027",
+        "Sale Time": "10:30AM",
+        "Continued Date/Time": "N/A",
+        "Opening Bid": "N/A",
+        "Sale Location(City)": "",
+        "Civil Case No.": "Lamar",
+        "Firm File#": "257160",
+        "scraped_at": "2026-12-12T22:57:20.209121Z"
     },
     {
         "County": "Boone",
@@ -53,63 +53,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Columbia",
         "Firm File#": "263344",
-        "scraped_at": "2026-12-12T00:23:00.772804Z"
-    },
-    {
-        "County": "Buchanan",
-        "Property Address": "1322 - 1324 N 2nd Street Saint",
-        "Property City": "Joseph",
-        "Property Zip": "64501",
-        "Sale Date": "12/11/2026",
-        "Sale Time": "11:00AM",
-        "Continued Date/Time": "N/A",
-        "Opening Bid": "$120,247.36",
-        "Sale Location(City)": "St.",
-        "Civil Case No.": "Joseph",
-        "Firm File#": "245652",
-        "scraped_at": "2026-12-12T00:23:00.772823Z"
-    },
-    {
-        "County": "Buchanan",
-        "Property Address": "837 S 18th St Saint",
-        "Property City": "Joseph",
-        "Property Zip": "64507",
-        "Sale Date": "12/11/2026",
-        "Sale Time": "11:00AM",
-        "Continued Date/Time": "N/A",
-        "Opening Bid": "$57,245.09",
-        "Sale Location(City)": "St.",
-        "Civil Case No.": "Joseph",
-        "Firm File#": "262843",
-        "scraped_at": "2026-12-12T00:23:00.772837Z"
-    },
-    {
-        "County": "Buchanan",
-        "Property Address": "2606 Mitchell Ave Saint",
-        "Property City": "Joseph",
-        "Property Zip": "64507",
-        "Sale Date": "12/11/2026",
-        "Sale Time": "11:00AM",
-        "Continued Date/Time": "N/A",
-        "Opening Bid": "$118,793.07",
-        "Sale Location(City)": "St.",
-        "Civil Case No.": "Joseph",
-        "Firm File#": "245652",
-        "scraped_at": "2026-12-12T00:23:00.772850Z"
-    },
-    {
-        "County": "Buchanan",
-        "Property Address": "2909 Gene Field Rd St.",
-        "Property City": "Joseph",
-        "Property Zip": "64506",
-        "Sale Date": "12/11/2026",
-        "Sale Time": "11:00AM",
-        "Continued Date/Time": "N/A",
-        "Opening Bid": "$39,953.45",
-        "Sale Location(City)": "St.",
-        "Civil Case No.": "Joseph",
-        "Firm File#": "261232",
-        "scraped_at": "2026-12-12T00:23:00.772862Z"
+        "scraped_at": "2026-12-12T22:57:20.209130Z"
     },
     {
         "County": "Buchanan",
@@ -123,7 +67,7 @@
         "Sale Location(City)": "St.",
         "Civil Case No.": "Joseph",
         "Firm File#": "239291",
-        "scraped_at": "2026-12-12T00:23:00.772874Z"
+        "scraped_at": "2026-12-12T22:57:20.209140Z"
     },
     {
         "County": "Butler",
@@ -137,7 +81,21 @@
         "Sale Location(City)": "Poplar",
         "Civil Case No.": "Bluff",
         "Firm File#": "262852",
-        "scraped_at": "2026-12-12T00:23:00.772891Z"
+        "scraped_at": "2026-12-12T22:57:20.209149Z"
+    },
+    {
+        "County": "Butler",
+        "Property Address": "1509 Sunset Dr Poplar",
+        "Property City": "Bluff",
+        "Property Zip": "63901",
+        "Sale Date": "1/8/2027",
+        "Sale Time": "12:15PM",
+        "Continued Date/Time": "N/A",
+        "Opening Bid": "N/A",
+        "Sale Location(City)": "Poplar",
+        "Civil Case No.": "Bluff",
+        "Firm File#": "256007",
+        "scraped_at": "2026-12-12T22:57:20.209155Z"
     },
     {
         "County": "Camden",
@@ -151,7 +109,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Camdenton",
         "Firm File#": "221016",
-        "scraped_at": "2026-12-12T00:23:00.772922Z"
+        "scraped_at": "2026-12-12T22:57:20.209164Z"
     },
     {
         "County": "Cass",
@@ -165,7 +123,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Harrisonville",
         "Firm File#": "256516",
-        "scraped_at": "2026-12-12T00:23:00.868497Z"
+        "scraped_at": "2026-12-12T22:57:20.209172Z"
     },
     {
         "County": "Cass",
@@ -179,7 +137,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Harrisonville",
         "Firm File#": "263106",
-        "scraped_at": "2026-12-12T00:23:00.868522Z"
+        "scraped_at": "2026-12-12T22:57:20.209179Z"
     },
     {
         "County": "Cass",
@@ -193,7 +151,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Harrisonville",
         "Firm File#": "259295",
-        "scraped_at": "2026-12-12T00:23:00.868537Z"
+        "scraped_at": "2026-12-12T22:57:20.209184Z"
     },
     {
         "County": "Cass",
@@ -207,7 +165,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Harrisonville",
         "Firm File#": "243587",
-        "scraped_at": "2026-12-12T00:23:00.868551Z"
+        "scraped_at": "2026-12-12T22:57:20.209190Z"
     },
     {
         "County": "Cass",
@@ -221,7 +179,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Harrisonville",
         "Firm File#": "263367",
-        "scraped_at": "2026-12-12T00:23:00.868565Z"
+        "scraped_at": "2026-12-12T22:57:20.209196Z"
     },
     {
         "County": "Christian",
@@ -235,7 +193,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Ozark",
         "Firm File#": "244317",
-        "scraped_at": "2026-12-12T00:23:00.868584Z"
+        "scraped_at": "2026-12-12T22:57:20.266218Z"
     },
     {
         "County": "Christian",
@@ -249,7 +207,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Ozark",
         "Firm File#": "259331",
-        "scraped_at": "2026-12-12T00:23:00.868597Z"
+        "scraped_at": "2026-12-12T22:57:20.266244Z"
     },
     {
         "County": "Clay",
@@ -263,7 +221,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Liberty",
         "Firm File#": "263146",
-        "scraped_at": "2026-12-12T00:23:00.868615Z"
+        "scraped_at": "2026-12-12T22:57:20.266259Z"
     },
     {
         "County": "Clay",
@@ -277,7 +235,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Liberty",
         "Firm File#": "263701",
-        "scraped_at": "2026-12-12T00:23:00.868629Z"
+        "scraped_at": "2026-12-12T22:57:20.266269Z"
     },
     {
         "County": "Dallas",
@@ -291,7 +249,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Buffalo",
         "Firm File#": "263037",
-        "scraped_at": "2026-12-12T00:23:00.868646Z"
+        "scraped_at": "2026-12-12T22:57:20.266282Z"
     },
     {
         "County": "DeKalb",
@@ -305,7 +263,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Maysville",
         "Firm File#": "262041",
-        "scraped_at": "2026-12-12T00:23:00.868663Z"
+        "scraped_at": "2026-12-12T22:57:20.266295Z"
     },
     {
         "County": "Franklin",
@@ -319,7 +277,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Union",
         "Firm File#": "254613",
-        "scraped_at": "2026-12-12T00:23:00.868683Z"
+        "scraped_at": "2026-12-12T22:57:20.266308Z"
     },
     {
         "County": "Greene",
@@ -333,7 +291,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Springfield",
         "Firm File#": "262881",
-        "scraped_at": "2026-12-12T00:23:00.868704Z"
+        "scraped_at": "2026-12-12T22:57:20.266322Z"
     },
     {
         "County": "Greene",
@@ -347,7 +305,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Springfield",
         "Firm File#": "262394",
-        "scraped_at": "2026-12-12T00:23:00.868716Z"
+        "scraped_at": "2026-12-12T22:57:20.266351Z"
     },
     {
         "County": "Hickory",
@@ -361,7 +319,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Hermitage",
         "Firm File#": "262990",
-        "scraped_at": "2026-12-12T00:23:00.958644Z"
+        "scraped_at": "2026-12-12T22:57:20.266364Z"
     },
     {
         "County": "Howell",
@@ -375,21 +333,7 @@
         "Sale Location(City)": "West",
         "Civil Case No.": "Plains",
         "Firm File#": "196352",
-        "scraped_at": "2026-12-12T00:23:00.958674Z"
-    },
-    {
-        "County": "Jackson",
-        "Property Address": "11701 Drury Ave Kansas",
-        "Property City": "City",
-        "Property Zip": "64137",
-        "Sale Date": "12/17/2026",
-        "Sale Time": "2:00PM",
-        "Continued Date/Time": "N/A",
-        "Opening Bid": "N/A",
-        "Sale Location(City)": "Kansas",
-        "Civil Case No.": "City",
-        "Firm File#": "261336",
-        "scraped_at": "2026-12-12T00:23:00.958693Z"
+        "scraped_at": "2026-12-12T22:57:20.266377Z"
     },
     {
         "County": "Jackson",
@@ -403,7 +347,21 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Independence",
         "Firm File#": "262627",
-        "scraped_at": "2026-12-12T00:23:00.958706Z"
+        "scraped_at": "2026-12-12T22:57:20.321392Z"
+    },
+    {
+        "County": "Jackson",
+        "Property Address": "11701 Drury Ave Kansas",
+        "Property City": "City",
+        "Property Zip": "64137",
+        "Sale Date": "12/17/2026",
+        "Sale Time": "2:00PM",
+        "Continued Date/Time": "N/A",
+        "Opening Bid": "N/A",
+        "Sale Location(City)": "Kansas",
+        "Civil Case No.": "City",
+        "Firm File#": "261336",
+        "scraped_at": "2026-12-12T22:57:20.321413Z"
     },
     {
         "County": "Jasper",
@@ -417,7 +375,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Carthage",
         "Firm File#": "263253",
-        "scraped_at": "2026-12-12T00:23:00.958723Z"
+        "scraped_at": "2026-12-12T22:57:20.321423Z"
     },
     {
         "County": "Jasper",
@@ -431,7 +389,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Carthage",
         "Firm File#": "259409",
-        "scraped_at": "2026-12-12T00:23:00.958734Z"
+        "scraped_at": "2026-12-12T22:57:20.321430Z"
     },
     {
         "County": "Jefferson",
@@ -445,7 +403,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Hillsboro",
         "Firm File#": "248401",
-        "scraped_at": "2026-12-12T00:23:00.958750Z"
+        "scraped_at": "2026-12-12T22:57:20.321438Z"
     },
     {
         "County": "Jefferson",
@@ -459,21 +417,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Hillsboro",
         "Firm File#": "262029",
-        "scraped_at": "2026-12-12T00:23:00.958762Z"
-    },
-    {
-        "County": "Jefferson",
-        "Property Address": "1122 Fletcher St De",
-        "Property City": "Soto",
-        "Property Zip": "63020",
-        "Sale Date": "1/7/2027",
-        "Sale Time": "3:30PM",
-        "Continued Date/Time": "N/A",
-        "Opening Bid": "N/A",
-        "Sale Location(City)": "",
-        "Civil Case No.": "Hillsboro",
-        "Firm File#": "234681",
-        "scraped_at": "2026-12-12T00:23:00.958773Z"
+        "scraped_at": "2026-12-12T22:57:20.321444Z"
     },
     {
         "County": "Jefferson",
@@ -487,7 +431,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Hillsboro",
         "Firm File#": "243643",
-        "scraped_at": "2026-12-12T00:23:00.958784Z"
+        "scraped_at": "2026-12-12T22:57:20.321449Z"
     },
     {
         "County": "Jefferson",
@@ -501,12 +445,12 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Hillsboro",
         "Firm File#": "233380",
-        "scraped_at": "2026-12-12T00:23:00.958795Z"
+        "scraped_at": "2026-12-12T22:57:20.321454Z"
     },
     {
         "County": "Jefferson",
-        "Property Address": "412 Patricia Ct",
-        "Property City": "Desoto",
+        "Property Address": "1122 Fletcher St De",
+        "Property City": "Soto",
         "Property Zip": "63020",
         "Sale Date": "1/7/2027",
         "Sale Time": "3:30PM",
@@ -514,8 +458,8 @@
         "Opening Bid": "N/A",
         "Sale Location(City)": "",
         "Civil Case No.": "Hillsboro",
-        "Firm File#": "263213",
-        "scraped_at": "2026-12-12T00:23:00.958805Z"
+        "Firm File#": "234681",
+        "scraped_at": "2026-12-12T22:57:20.321460Z"
     },
     {
         "County": "Jefferson",
@@ -529,7 +473,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Hillsboro",
         "Firm File#": "263092",
-        "scraped_at": "2026-12-12T00:23:00.958816Z"
+        "scraped_at": "2026-12-12T22:57:20.321465Z"
     },
     {
         "County": "Jefferson",
@@ -543,21 +487,21 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Hillsboro",
         "Firm File#": "263242",
-        "scraped_at": "2026-12-12T00:23:00.958827Z"
+        "scraped_at": "2026-12-12T22:57:20.321470Z"
     },
     {
-        "County": "Lafayette",
-        "Property Address": "308 W Dryden St",
-        "Property City": "Odessa",
-        "Property Zip": "64076",
-        "Sale Date": "12/8/2026",
-        "Sale Time": "1:30PM",
-        "Continued Date/Time": "12/11/2026",
-        "Opening Bid": "$112,500.00",
+        "County": "Jefferson",
+        "Property Address": "412 Patricia Ct",
+        "Property City": "Desoto",
+        "Property Zip": "63020",
+        "Sale Date": "1/7/2027",
+        "Sale Time": "3:30PM",
+        "Continued Date/Time": "N/A",
+        "Opening Bid": "N/A",
         "Sale Location(City)": "",
-        "Civil Case No.": "Lexington",
-        "Firm File#": "262892",
-        "scraped_at": "2026-12-12T00:23:01.064974Z"
+        "Civil Case No.": "Hillsboro",
+        "Firm File#": "263213",
+        "scraped_at": "2026-12-12T22:57:20.321475Z"
     },
     {
         "County": "Lafayette",
@@ -571,7 +515,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Lexington",
         "Firm File#": "260938",
-        "scraped_at": "2026-12-12T00:23:01.065002Z"
+        "scraped_at": "2026-12-12T22:57:20.321482Z"
     },
     {
         "County": "Lafayette",
@@ -585,7 +529,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Lexington",
         "Firm File#": "240671",
-        "scraped_at": "2026-12-12T00:23:01.065016Z"
+        "scraped_at": "2026-12-12T22:57:20.321487Z"
     },
     {
         "County": "Lafayette",
@@ -599,7 +543,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Lexington",
         "Firm File#": "262395",
-        "scraped_at": "2026-12-12T00:23:01.065028Z"
+        "scraped_at": "2026-12-12T22:57:20.321492Z"
     },
     {
         "County": "Marion",
@@ -613,7 +557,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Palmyra",
         "Firm File#": "261401",
-        "scraped_at": "2026-12-12T00:23:01.065043Z"
+        "scraped_at": "2026-12-12T22:57:20.321499Z"
     },
     {
         "County": "McDonald",
@@ -627,7 +571,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Pineville",
         "Firm File#": "263254",
-        "scraped_at": "2026-12-12T00:23:01.065059Z"
+        "scraped_at": "2026-12-12T22:57:20.321507Z"
     },
     {
         "County": "Morgan",
@@ -641,7 +585,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Versailles",
         "Firm File#": "262693",
-        "scraped_at": "2026-12-12T00:23:01.065074Z"
+        "scraped_at": "2026-12-12T22:57:20.371132Z"
     },
     {
         "County": "Newton",
@@ -655,7 +599,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Neosho",
         "Firm File#": "263133",
-        "scraped_at": "2026-12-12T00:23:01.065090Z"
+        "scraped_at": "2026-12-12T22:57:20.371153Z"
     },
     {
         "County": "Newton",
@@ -669,7 +613,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Neosho",
         "Firm File#": "263172",
-        "scraped_at": "2026-12-12T00:23:01.065101Z"
+        "scraped_at": "2026-12-12T22:57:20.371160Z"
     },
     {
         "County": "Perry",
@@ -683,21 +627,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Perryville",
         "Firm File#": "247945",
-        "scraped_at": "2026-12-12T00:23:01.065120Z"
-    },
-    {
-        "County": "Platte",
-        "Property Address": "8316 NW 90th St Kansas",
-        "Property City": "City",
-        "Property Zip": "64153",
-        "Sale Date": "12/11/2026",
-        "Sale Time": "9:00AM",
-        "Continued Date/Time": "N/A",
-        "Opening Bid": "$479,085.00",
-        "Sale Location(City)": "Platte",
-        "Civil Case No.": "City",
-        "Firm File#": "254162",
-        "scraped_at": "2026-12-12T00:23:01.065136Z"
+        "scraped_at": "2026-12-12T22:57:20.371171Z"
     },
     {
         "County": "Platte",
@@ -711,7 +641,7 @@
         "Sale Location(City)": "Platte",
         "Civil Case No.": "City",
         "Firm File#": "262258",
-        "scraped_at": "2026-12-12T00:23:01.065148Z"
+        "scraped_at": "2026-12-12T22:57:20.371180Z"
     },
     {
         "County": "Platte",
@@ -725,7 +655,7 @@
         "Sale Location(City)": "Platte",
         "Civil Case No.": "City",
         "Firm File#": "262518",
-        "scraped_at": "2026-12-12T00:23:01.065160Z"
+        "scraped_at": "2026-12-12T22:57:20.371187Z"
     },
     {
         "County": "Pulaski",
@@ -739,7 +669,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Waynesville",
         "Firm File#": "262988",
-        "scraped_at": "2026-12-12T00:23:01.159875Z"
+        "scraped_at": "2026-12-12T22:57:20.371195Z"
     },
     {
         "County": "Pulaski",
@@ -753,7 +683,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Waynesville",
         "Firm File#": "175303",
-        "scraped_at": "2026-12-12T00:23:01.159917Z"
+        "scraped_at": "2026-12-12T22:57:20.371201Z"
     },
     {
         "County": "Saline",
@@ -767,7 +697,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Marshall",
         "Firm File#": "262841",
-        "scraped_at": "2026-12-12T00:23:01.159936Z"
+        "scraped_at": "2026-12-12T22:57:20.371208Z"
     },
     {
         "County": "Saline",
@@ -781,7 +711,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Marshall",
         "Firm File#": "261974",
-        "scraped_at": "2026-12-12T00:23:01.159949Z"
+        "scraped_at": "2026-12-12T22:57:20.371214Z"
     },
     {
         "County": "Scott",
@@ -795,7 +725,21 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Benton",
         "Firm File#": "262617",
-        "scraped_at": "2026-12-12T00:23:01.159966Z"
+        "scraped_at": "2026-12-12T22:57:20.371221Z"
+    },
+    {
+        "County": "Scott",
+        "Property Address": "1404 W Murray Ln",
+        "Property City": "Sikeston",
+        "Property Zip": "63801",
+        "Sale Date": "1/8/2027",
+        "Sale Time": "11:00AM",
+        "Continued Date/Time": "N/A",
+        "Opening Bid": "N/A",
+        "Sale Location(City)": "",
+        "Civil Case No.": "Benton",
+        "Firm File#": "247406",
+        "scraped_at": "2026-12-12T22:57:20.371226Z"
     },
     {
         "County": "St. Charles",
@@ -809,7 +753,7 @@
         "Sale Location(City)": "St.",
         "Civil Case No.": "Charles",
         "Firm File#": "259406",
-        "scraped_at": "2026-12-12T00:23:01.159984Z"
+        "scraped_at": "2026-12-12T22:57:20.415181Z"
     },
     {
         "County": "St. Charles",
@@ -823,7 +767,7 @@
         "Sale Location(City)": "St.",
         "Civil Case No.": "Charles",
         "Firm File#": "256385",
-        "scraped_at": "2026-12-12T00:23:01.159997Z"
+        "scraped_at": "2026-12-12T22:57:20.415200Z"
     },
     {
         "County": "St. Charles",
@@ -837,7 +781,7 @@
         "Sale Location(City)": "St.",
         "Civil Case No.": "Charles",
         "Firm File#": "217674",
-        "scraped_at": "2026-12-12T00:23:01.160009Z"
+        "scraped_at": "2026-12-12T22:57:20.415207Z"
     },
     {
         "County": "St. Clair",
@@ -851,7 +795,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Osceola",
         "Firm File#": "261513",
-        "scraped_at": "2026-12-12T00:23:01.160026Z"
+        "scraped_at": "2026-12-12T22:57:20.415218Z"
     },
     {
         "County": "St. Louis",
@@ -865,7 +809,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Clayton",
         "Firm File#": "260732",
-        "scraped_at": "2026-12-12T00:23:01.160043Z"
+        "scraped_at": "2026-12-12T22:57:20.415227Z"
     },
     {
         "County": "St. Louis",
@@ -879,7 +823,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Clayton",
         "Firm File#": "256585",
-        "scraped_at": "2026-12-12T00:23:01.160054Z"
+        "scraped_at": "2026-12-12T22:57:20.415233Z"
     },
     {
         "County": "St. Louis",
@@ -893,7 +837,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Clayton",
         "Firm File#": "225036",
-        "scraped_at": "2026-12-12T00:23:01.160065Z"
+        "scraped_at": "2026-12-12T22:57:20.415238Z"
     },
     {
         "County": "St. Louis",
@@ -907,7 +851,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Clayton",
         "Firm File#": "260534",
-        "scraped_at": "2026-12-12T00:23:01.160078Z"
+        "scraped_at": "2026-12-12T22:57:20.415244Z"
     },
     {
         "County": "Ste. Genevieve",
@@ -921,7 +865,7 @@
         "Sale Location(City)": "Ste.",
         "Civil Case No.": "Genevieve",
         "Firm File#": "263077",
-        "scraped_at": "2026-12-12T00:23:01.160095Z"
+        "scraped_at": "2026-12-12T22:57:20.415253Z"
     },
     {
         "County": "Stone",
@@ -935,7 +879,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Galena",
         "Firm File#": "262875",
-        "scraped_at": "2026-12-12T00:23:01.196020Z"
+        "scraped_at": "2026-12-12T22:57:20.415261Z"
     },
     {
         "County": "Stone",
@@ -949,7 +893,7 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Galena",
         "Firm File#": "262663",
-        "scraped_at": "2026-12-12T00:23:01.196044Z"
+        "scraped_at": "2026-12-12T22:57:20.415266Z"
     },
     {
         "County": "Stone",
@@ -963,6 +907,20 @@
         "Sale Location(City)": "",
         "Civil Case No.": "Galena",
         "Firm File#": "262624",
-        "scraped_at": "2026-12-12T00:23:01.196057Z"
+        "scraped_at": "2026-12-12T22:57:20.415271Z"
+    },
+    {
+        "County": "Vernon",
+        "Property Address": "104 W Atlantic St",
+        "Property City": "Nevada",
+        "Property Zip": "64772",
+        "Sale Date": "1/4/2027",
+        "Sale Time": "1:00PM",
+        "Continued Date/Time": "N/A",
+        "Opening Bid": "N/A",
+        "Sale Location(City)": "",
+        "Civil Case No.": "Nevada",
+        "Firm File#": "263632",
+        "scraped_at": "2026-12-12T22:57:20.415278Z"
     }
 ]
